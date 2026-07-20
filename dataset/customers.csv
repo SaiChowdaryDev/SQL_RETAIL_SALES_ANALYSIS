@@ -1,0 +1,6 @@
+customer_id,customer_name,city,email
+1,John,New York,john@gmail.com
+2,Alice,Chicago,alice@gmail.com
+3,Bob,Boston,bob@gmail.com
+4,David,Seattle,david@gmail.com
+5,Emma,Dallas,emma@gmail.com
